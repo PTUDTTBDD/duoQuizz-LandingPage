@@ -1,18 +1,39 @@
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const items = document.querySelectorAll('.reveal');
-if (reducedMotion || !('IntersectionObserver' in window)) {
-  items.forEach((item) => item.classList.add('visible'));
-} else {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
+const dialog = document.getElementById("screen-lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const lightboxTitle = document.getElementById("lightbox-title");
+const lightboxDesc = document.getElementById("lightbox-desc");
+
+if (dialog && lightboxImg && lightboxTitle && lightboxDesc) {
+  const triggers = document.querySelectorAll("[data-lightbox-src]");
+
+  triggers.forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const src = trigger.getAttribute("data-lightbox-src");
+      const title = trigger.getAttribute("data-lightbox-title") || "Ảnh giao diện DuoQuiz";
+      const desc = trigger.getAttribute("data-lightbox-desc") || "";
+      if (!src) return;
+
+      lightboxImg.setAttribute("src", src);
+      lightboxImg.setAttribute("alt", title);
+      lightboxTitle.textContent = title;
+      lightboxDesc.textContent = desc;
+
+      if (typeof dialog.showModal === "function") {
+        dialog.showModal();
+      } else {
+        window.open(src, "_blank", "noopener,noreferrer");
       }
     });
-  }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
-  items.forEach((item) => {
-    item.classList.add('will-reveal');
-    observer.observe(item);
+  });
+
+  dialog.querySelector("[data-lightbox-close]")?.addEventListener("click", () => {
+    dialog.close();
+  });
+
+  // Đóng khi bấm ra vùng nền tối xung quanh
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) {
+      dialog.close();
+    }
   });
 }
