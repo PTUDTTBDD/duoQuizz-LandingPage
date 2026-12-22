@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f8f9fd">
-  <meta name="description" content="DuoQuiz giúp sinh viên tạo quiz từ slide, nhận ra phần kiến thức chưa vững và đối chiếu với đúng trang tài liệu nguồn.">
+  <meta name="description" content="DuoQuiz giúp sinh viên tạo quiz từ slide PDF, kiểm chứng đáp án với tài liệu nguồn và ôn giãn cách Leitner mỗi ngày.">
   <title>DuoQuiz — Biết mình hổng chỗ nào trước khi quá muộn</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,68 +16,184 @@
   <a class="skip" href="#main">Bỏ qua điều hướng</a>
   <header class="site-header"><div class="wrap nav-wrap">
     <a class="logo" href="#top" aria-label="DuoQuiz, về đầu trang"><span class="logo-mark" aria-hidden="true"><img src="logo-duoquiz.svg" alt="" width="95" height="70"></span><span>DuoQuiz</span></a>
-    <nav aria-label="Điều hướng chính"><a href="#problem">Bài toán</a><a href="#features">Giải pháp</a><a href="#showcase">Thiết kế</a></nav>
-    <a class="button button-small" href="#project">Khám phá dự án <span aria-hidden="true">↗</span></a>
+    <nav aria-label="Điều hướng chính"><a href="#problem">Bài toán</a><a href="#features">Giải pháp</a><a href="#showcase">Trải nghiệm</a></nav>
+    <a class="button button-small" href="#download">Tải ứng dụng <span aria-hidden="true">↓</span></a>
   </div></header>
   <main id="main">
     <section class="hero" id="top"><div class="wrap hero-grid">
       <div class="hero-copy reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> HỌC TỪ SLIDE • KIỂM TRA BẰNG QUIZ</span>
-        <h1>Biết mình hổng chỗ nào <em>trước khi quá muộn.</em></h1>
-        <p class="hero-lead">DuoQuiz biến slide bài giảng thành câu hỏi trắc nghiệm. Tự kiểm tra trong khoảng 5 phút, xem lại câu sai và đối chiếu đáp án với đúng trang nguồn.</p>
-        <div class="hero-actions"><a class="button hero-cta-primary" href="#features">Khám phá giải pháp <svg viewBox="0 0 20 20" width="19" height="19" fill="none" aria-hidden="true" focusable="false"><path d="M4 10h11m0 0-4.5-4.5M15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="button hero-cta-secondary" href="#showcase">Xem giao diện <svg viewBox="0 0 20 20" width="19" height="19" fill="none" aria-hidden="true" focusable="false"><path d="M10 3.5v12m0 0-4.5-4.5M10 15.5l4.5-4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        <h1><span class="hero-title-first">Biết mình <span class="hero-highlight">hổng chỗ nào</span></span> <em>trước khi quá muộn.</em></h1>
+        <p class="hero-lead">DuoQuiz biến slide PDF thành những phiên ôn trắc nghiệm ngắn mỗi ngày. Tự kiểm tra, mở đúng trang nguồn khi cần và ôn lại phần chưa vững theo lịch Leitner.</p>
+        <div class="hero-actions"><a class="button hero-cta-primary" href="https://github.com/PTUDTTBDD/duoQuiz-frontend/releases" target="_blank" rel="noopener noreferrer">Tải APK Android <svg viewBox="0 0 20 20" width="19" height="19" fill="none" aria-hidden="true" focusable="false"><path d="M4 10h11m0 0-4.5-4.5M15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="button hero-cta-secondary" href="#showcase">Xem giao diện <svg viewBox="0 0 20 20" width="19" height="19" fill="none" aria-hidden="true" focusable="false"><path d="M10 3.5v12m0 0-4.5-4.5M10 15.5l4.5-4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </div>
-      <div class="hero-art reveal" aria-label="Minh họa giao diện DuoQuiz trên điện thoại">
+      <div class="hero-art reveal" aria-label="Ảnh chụp giao diện thực tế DuoQuiz trên điện thoại">
         <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="phone phone-back"><div class="phone-top"><i></i><span>9:41</span></div><div class="phone-screen"><span class="screen-kicker">NGUỒN CÂU HỎI</span><h3>Trang 12 / 24</h3><p>Cấu trúc dữ liệu.pdf</p><div class="source-paper"><small>CHƯƠNG 2 / TÌM KIẾM</small><strong>Thuật toán tìm kiếm nhị phân</strong><p>• Dữ liệu phải được sắp xếp trước</p><p>• So sánh với phần tử ở giữa</p><p>• Loại bỏ một nửa vùng tìm kiếm</p><b>Độ phức tạp O(log n)</b></div><div class="source-note">Đoạn được dùng tạo câu hỏi</div><div class="screen-button">Quay lại câu hỏi</div></div></div>
-        <div class="phone phone-front"><div class="phone-top"><i></i><span>9:41</span></div><div class="phone-screen"><span class="screen-kicker">THỨ TƯ, 11 THÁNG 11</span><h3>Chào Công 👋</h3><p>Hôm nay có vài câu đáng để ôn lại.</p><div class="review-panel"><small>ÔN TẬP HÔM NAY</small><strong>02 câu hỏi</strong><p>Từ 1 môn học đang chờ bạn</p><span>Ôn tập ngay</span></div><h4>Môn học của bạn</h4><div class="subject">▣ <span><b>Công nghệ phần mềm</b><small>2 tài liệu · 24 câu hỏi</small></span></div><div class="subject">▣ <span><b>Cấu trúc dữ liệu</b><small>1 tài liệu · 18 câu hỏi</small></span></div><div class="subject">▣ <span><b>Mạng máy tính</b><small>3 tài liệu · 20 câu hỏi</small></span></div><div class="bottom-nav">⌂ &nbsp;&nbsp;&nbsp; ▱ &nbsp;&nbsp;&nbsp; ☷ &nbsp;&nbsp;&nbsp; ⚙</div></div></div>
+        <div class="phone phone-back screenshot-phone"><img src="pics/2aOboRKkIi5nEfEdU47AXS9pUN7MEK5FYFZN9eFs.jpg" alt="Kết quả quiz có đáp án, giải thích, nút mở nguồn và báo câu sai" width="1280" height="2772" decoding="async"></div>
+        <div class="phone phone-front screenshot-phone"><img src="pics/2aOboRKkIjJWAQWGwp1rjz4j5dtQX0YtPpeYHdlg.jpg" alt="Trang chủ DuoQuiz, với số câu cần ôn và bốn hộp Leitner" width="1280" height="2772" decoding="async"></div>
       </div>
     </div></section>
     <section id="problem" class="section problem"><div class="wrap">
       <div class="section-top reveal"><span class="label">01 / BÀI TOÁN</span><h2>Đọc slide chưa chắc<br><span>đã hiểu bài.</span></h2><p>Điểm mù thường chỉ lộ ra khi sinh viên thử trả lời câu hỏi. Đến gần kỳ thi, thời gian để vá những chỗ hổng ấy đã ít đi.</p></div>
-      <div class="stats reveal"><div class="stat stat-purple"><strong>18<span>/24</span></strong><p>bắt đầu ôn trong vòng 7 ngày trước kỳ thi.</p><span class="stat-line"></span></div><div class="stat stat-yellow"><strong>8<span>/10</span></strong><p>chỉ nhận ra phần chưa vững khi làm đề, quiz hoặc giải thích lại.</p><span class="stat-line"></span></div><div class="stat stat-white"><strong>9<span>/24</span></strong><p>lo ngại câu hỏi do AI tạo ra có thể không chính xác.</p><span class="stat-line"></span></div></div>
+      <div class="stats reveal"><div class="stat stat-purple"><strong>18<span>/24</span></strong><p>bắt đầu ôn trong vòng 7 ngày trước kỳ thi.</p><span class="stat-line"></span></div><div class="stat stat-yellow"><strong>8<span>/10</span></strong><p>chỉ nhận ra phần chưa vững khi làm đề, quiz hoặc giải thích lại.</p><span class="stat-line"></span></div><div class="stat stat-white"><strong>10<span>/10</span></strong><p>người được phỏng vấn từng gặp AI trả lời sai kiến thức môn học.</p><span class="stat-line"></span></div></div>
+      <p class="research-source reveal">Khảo sát và phỏng vấn ở giai đoạn xác định sản phẩm DuoQuiz.</p>
       <div class="value-strip reveal"><div><span class="label">DÀNH CHO AI?</span><h3>Sinh viên học môn nhiều lý thuyết qua slide.</h3></div><div class="value-divider"></div><div><span class="label">DUOQUIZ MANG LẠI</span><h3>Ít công soạn câu hỏi. Thấy chỗ yếu sớm hơn. Tự kiểm chứng bằng slide gốc.</h3></div></div>
     </div></section>
     <section id="features" class="section features"><div class="wrap"><div class="section-top reveal"><span class="label">02 / GIẢI PHÁP</span><h2>Một vòng ôn tập.<br><span>Nhiều điều sáng tỏ.</span></h2><p>Từ tài liệu đã học đến tự kiểm tra, xem lại và ôn phần chưa vững — tất cả trong một hành trình mạch lạc.</p></div>
       <div class="bento" aria-label="Sáu tính năng của DuoQuiz">
         <article class="bento-card bento-feature reveal">
-          <div class="feature-copy"><span class="feature-step">01 <span>— Tạo Quiz</span></span><h3>Từ trang tài liệu<br>đến <em>câu hỏi.</em></h3><p>Chọn PDF và số câu. DuoQuiz tạo trắc nghiệm bốn lựa chọn, kèm giải thích từ nội dung có thể đọc được.</p></div>
-          <div class="feature-transform" role="img" aria-label="Tài liệu PDF trang 12 được chuyển thành bộ 10 câu hỏi">
-            <div class="transform-document"><span class="transform-type">PDF / CẤU TRÚC DỮ LIỆU</span><strong>Tìm kiếm nhị phân</strong><span class="paper-line"></span><span class="paper-line short"></span><mark>Dữ liệu phải được sắp xếp trước</mark><span class="paper-line"></span><small>TRANG 12 / 24</small></div>
+          <div class="feature-copy"><span class="feature-step">01 <span>— Tạo Quiz</span></span><h3>Từ trang tài liệu<br>đến <em>câu hỏi.</em></h3><p>Chọn nhiều PDF trong một môn, tùy chỉnh 1–25 câu, độ khó và yêu cầu riêng. AI tạo trắc nghiệm kèm giải thích bám sát tài liệu.</p></div>
+          <div class="feature-transform" role="img" aria-label="Ví dụ từ ứng dụng: PDF đề cương Lịch sử gồm 3 trang, được tạo thành bộ quiz 10 câu">
+            <div class="transform-document"><span class="transform-type">PDF / LỊCH SỬ</span><strong>Đề cương Lịch sử</strong><span class="paper-line"></span><span class="paper-line short"></span><mark>Sẵn sàng tạo quiz</mark><span class="paper-line"></span><small>3 TRANG · 244 KB</small></div>
             <span class="transform-arrow" aria-hidden="true">→</span>
-            <div class="transform-quiz"><span class="transform-type">QUIZ ĐÃ TẠO</span><strong>10 câu hỏi</strong><span>01. Tìm kiếm nhị phân cần điều kiện gì?</span><small>4 lựa chọn · Có giải thích</small></div>
+            <div class="transform-quiz"><span class="transform-type">QUIZ ĐÃ TẠO</span><strong>10 câu hỏi</strong><span>01. Sau Hiến pháp năm 1889, Nhật Bản thiết lập thể chế nào?</span><small>4 lựa chọn · Có giải thích</small></div>
           </div>
         </article>
         <article class="bento-card bento-answer reveal">
-          <div class="feature-copy"><span class="feature-step">02 <span>— Tự kiểm tra</span></span><h3>Hiểu bài bằng<br>cách <em>trả lời.</em></h3><p>Xem đáp án sau mỗi câu hoặc review toàn bộ khi hoàn thành.</p></div>
-          <div class="quiz-stage" role="img" aria-label="Câu 3 trong 10: Tìm kiếm nhị phân cần điều kiện gì? Lựa chọn A: Dữ liệu đã sắp xếp."><div class="quiz-stage-top"><span>CÂU 03 / 10</span><span>TỰ KIỂM TRA</span></div><strong>Tìm kiếm nhị phân cần điều kiện gì?</strong><div class="quiz-option selected"><b>A</b><span>Dữ liệu đã sắp xếp</span><span class="option-check" aria-hidden="true">✓</span></div><div class="quiz-option"><b>B</b><span>Dữ liệu ngẫu nhiên</span></div></div>
+          <div class="feature-copy"><span class="feature-step">02 <span>— Tự kiểm tra</span></span><h3>Hiểu bài bằng<br>cách <em>trả lời.</em></h3><p>Chọn xem đáp án ngay hoặc review khi hoàn thành. Câu hỏi và lời giải có hỗ trợ hiển thị công thức LaTeX.</p></div>
+          <div class="quiz-stage" role="img" aria-label="Ví dụ câu hỏi trong quiz Lịch sử: sau Hiến pháp 1889, Nhật Bản thiết lập thể chế nào? Đáp án A: Chế độ quân chủ lập hiến."><div class="quiz-stage-top"><span>CÂU 01 / 10</span><span>VÍ DỤ REVIEW</span></div><strong>Sau Hiến pháp năm 1889, Nhật Bản thiết lập thể chế nào?</strong><div class="quiz-option selected"><b>A</b><span>Quân chủ lập hiến</span><span class="option-check" aria-hidden="true">✓</span></div><div class="quiz-option"><b>B</b><span>Quân chủ chuyên chế</span></div></div>
         </article>
         <article class="bento-card bento-source reveal">
-          <div class="source-copy"><span class="feature-step">03 <span>— Kiểm chứng</span></span><h3>Mỗi đáp án<br>có <em>điểm tựa.</em></h3><p>Mở trang slide nguồn khi review; đoạn liên quan được đánh dấu nếu xác định được vị trí.</p></div>
-          <div class="source-sheet" role="img" aria-label="Trang nguồn 12 trong 24, đoạn liên quan: Dữ liệu phải được sắp xếp trước khi tìm kiếm."><div class="source-sheet-head"><span>CẤU TRÚC DỮ LIỆU.PDF</span><b>12 / 24</b></div><strong>Thuật toán tìm kiếm nhị phân</strong><span class="source-line"></span><mark>Dữ liệu phải được sắp xếp trước khi tìm kiếm.</mark><span class="source-line short"></span><span class="source-line"></span><small>ĐOẠN LIÊN QUAN ĐẾN CÂU HỎI</small></div>
+          <div class="source-copy"><span class="feature-step">03 <span>— Kiểm chứng</span></span><h3>Mỗi đáp án<br>có <em>điểm tựa.</em></h3><p>Mở đúng trang slide nguồn khi review, xem trích đoạn liên quan để tự kiểm chứng lời giải.</p></div>
+          <div class="source-sheet" role="img" aria-label="Tài liệu nguồn được gắn với câu hỏi Lịch sử, trang 1 của PDF đề cương thi Lịch sử"><div class="source-sheet-head"><span>ĐỀ CƯƠNG LỊCH SỬ.PDF</span><b>TRANG 1</b></div><strong>Nguồn của câu hỏi</strong><span class="source-line"></span><mark>Mở nguồn (Trang 1)</mark><span class="source-line short"></span><span class="source-line"></span><small>ĐỐI CHIẾU VỚI PDF GỐC</small></div>
         </article>
         <article class="bento-card bento-review reveal">
-          <div class="review-heading"><span class="feature-step">04 <span>— Ôn lại</span></span><h3>Sai hôm nay.<br><em>Hiểu lần sau.</em></h3><p>Câu chưa làm đúng quay lại theo lịch ôn đơn giản.</p></div>
-          <div class="review-flow" role="img" aria-label="Câu tìm kiếm nhị phân chưa đúng được đưa vào lịch ôn lại."><div class="review-row"><span class="review-state">CHƯA ĐÚNG</span><strong>Tìm kiếm nhị phân</strong><span class="review-line"></span></div><div class="review-flow-arrow" aria-hidden="true">↓</div><div class="review-row next"><span class="review-state">ÔN LẠI</span><strong>Xem lại câu hỏi</strong><small>Quay lại phần chưa vững</small></div></div>
+          <div class="review-heading"><span class="feature-step">04 <span>— Ôn giãn cách</span></span><h3>Sai hôm nay.<br><em>Hiểu lần sau.</em></h3><p>Câu sai vào Hộp 1. Trả lời đúng sẽ chuyển sang mốc ôn tiếp theo theo phương pháp Leitner (1, 3, 7, 14 ngày).</p></div>
+          <div class="review-flow" role="img" aria-label="Câu trả lời sai được đưa vào Hộp 1 rồi chuyển các hộp tiếp theo khi làm đúng."><div class="review-row"><span class="review-state">HỘP 1 · 1 NGÀY</span><strong>Câu trả lời sai</strong><span class="review-line"></span></div><div class="review-flow-arrow" aria-hidden="true">↓</div><div class="review-row next"><span class="review-state">HỘP 2 → 3 → 4</span><strong>3 · 7 · 14 ngày</strong><small>Trả lời đúng để giãn lịch ôn</small></div></div>
         </article>
         <article class="bento-card bento-reminder reveal">
-          <div><span class="feature-step">05 <span>— Nhắc ôn</span></span><h3>Một lời nhắc.<br><em>Đúng lúc.</em></h3><p>Tối đa một lần mỗi ngày; chọn giờ phù hợp hoặc tắt thông báo.</p></div>
+          <div><span class="feature-step">05 <span>— Nhắc ôn</span></span><h3>Một lời nhắc.<br><em>Đúng lúc.</em></h3><p>Chọn giờ phù hợp, nhận tối đa một thông báo mỗi ngày và chạm để vào thẳng phiên ôn.</p></div>
           <div class="reminder-note" role="img" aria-label="Thông báo nhắc ôn tập, tối đa một lần mỗi ngày."><span>NHẮC ÔN TẬP</span><strong>Đến giờ xem lại<br>phần chưa vững</strong><small>Tối đa 1 lần / ngày</small></div>
         </article>
         <article class="bento-card bento-feedback reveal">
-          <div><span class="feature-step">06 <span>— Phản hồi</span></span><h3>Câu hỏi chưa ổn?<br><em>Hãy báo lại.</em></h3><p>Gửi phản hồi để nhóm kiểm tra chất lượng nội dung do AI tạo ra.</p></div>
-          <div class="feedback-note" role="img" aria-label="Gửi phản hồi về câu hỏi cần nhóm DuoQuiz kiểm tra."><span>PHẢN HỒI CÂU HỎI</span><strong>Câu hỏi cần kiểm tra</strong><small>Báo lại cho nhóm DuoQuiz <span aria-hidden="true">↗</span></small></div>
+          <div><span class="feature-step">06 <span>— AI đối chứng</span></span><h3>Câu hỏi chưa ổn?<br><em>Hãy báo lại.</em></h3><p>Báo câu sai để AI đối chiếu slide gốc và nguồn web, tự sửa khi phát hiện sai hoặc gắn nhãn đã đối chứng.</p></div>
+          <div class="feedback-note" role="img" aria-label="Báo câu sai để AI tự động đối chứng câu hỏi."><span>ĐỐI CHỨNG CÂU HỎI</span><strong>Kiểm tra lại đáp án</strong><small>Báo câu sai <span aria-hidden="true">↗</span></small></div>
         </article>
       </div>
-      <p class="scope-note">MVP ưu tiên PDF nhiều văn bản. Các trang chứa nhiều sơ đồ hoặc công thức phức tạp có thể chưa tạo được câu hỏi phù hợp.</p>
+      <p class="scope-note">Đăng nhập bằng Google hoặc email, tự lưu tiến độ và hỗ trợ giao diện sáng / tối.</p>
     </div></section>
-    <section id="showcase" class="section showcase"><div class="wrap"><div class="section-top reveal"><span class="label">03 / TRẢI NGHIỆM SẢN PHẨM</span><h2>Học qua từng bước.<br><span>Hiểu rõ từng câu.</span></h2><p>Ba giai đoạn nối tiếp, từ chọn tài liệu đến kiểm chứng điều mình vừa học.</p></div>
-      <div class="journey">
-        <article class="journey-step reveal"><div class="journey-copy"><span class="stage">GIAI ĐOẠN 01</span><h3>Chuẩn bị</h3><p>Sắp xếp tài liệu theo môn, tải slide PDF và chọn phần bạn muốn ôn.</p><span class="journey-tag">Chọn môn · Tải tài liệu</span></div><div class="journey-visual visual-lavender"><div class="demo-phone"><div class="demo-notch"></div><small>MÔN HỌC</small><h4>Môn học của bạn</h4><div class="demo-row">▣ &nbsp; Công nghệ phần mềm</div><div class="demo-row">▣ &nbsp; Cấu trúc dữ liệu</div><div class="demo-row">▣ &nbsp; Mạng máy tính</div><div class="demo-primary">+ Tạo môn</div></div><div class="demo-phone secondary"><div class="demo-notch"></div><small>THƯ VIỆN TÀI LIỆU</small><h4>Tải lên PDF mới</h4><div class="demo-upload">↑<br>Chọn PDF từ thiết bị</div><div class="demo-row">Bài 03 – Quy trình phát triển.pdf</div></div></div></article>
-        <article class="journey-step reverse reveal"><div class="journey-copy"><span class="stage">GIAI ĐOẠN 02</span><h3>Luyện tập</h3><p>Quiz được tạo từ slide. Chọn cách nhận phản hồi phù hợp và dành một phiên ngắn để tự kiểm tra.</p><span class="journey-tag">Tạo quiz · Trả lời</span></div><div class="journey-visual visual-cream"><div class="demo-phone"><div class="demo-notch"></div><small>TẠO QUIZ TỪ PDF</small><h4>Quiz đã sẵn sàng!</h4><div class="demo-row">10 câu hỏi · 4 lựa chọn</div><div class="demo-row">Nguồn: Cấu trúc dữ liệu.pdf</div><div class="demo-primary">Bắt đầu làm quiz</div></div><div class="demo-phone secondary"><div class="demo-notch"></div><small>CÂU 03 / 10</small><h4>Thuật toán tìm kiếm nhị phân cần gì?</h4><div class="demo-row">A. Dữ liệu đã sắp xếp</div><div class="demo-row">B. Dữ liệu ngẫu nhiên</div></div></div></article>
-        <article class="journey-step reveal"><div class="journey-copy"><span class="stage">GIAI ĐOẠN 03</span><h3>Kiểm chứng</h3><p>Review đáp án, mở trang slide nguồn khi cần và đưa câu sai vào lịch ôn lại.</p><span class="journey-tag">Review · Mở nguồn</span></div><div class="journey-visual visual-blue"><div class="demo-phone"><div class="demo-notch"></div><small>KIỂM TRA ĐÁP ÁN</small><h4>Câu trả lời của bạn</h4><div class="demo-row">Đáp án đúng: A</div><div class="demo-row">Giải thích: dữ liệu phải được sắp xếp trước.</div><div class="demo-primary">Mở trang nguồn</div></div><div class="demo-phone secondary"><div class="demo-notch"></div><small>TRANG 12 / 24</small><h4>Tìm kiếm nhị phân</h4><div class="demo-highlight">Dữ liệu phải được sắp xếp trước khi tìm kiếm.</div><div class="demo-row">Độ phức tạp O(log n)</div></div></div></article>
+    <section id="showcase" class="section showcase">
+      <div class="wrap">
+        <div class="section-top reveal">
+          <span class="label">03 / TRẢI NGHIỆM SẢN PHẨM</span>
+          <h2>Từ một file PDF.<br><span>Đến vòng ôn mỗi ngày.</span></h2>
+          <p>Theo dõi một ví dụ từ bộ quiz Lịch sử của ứng dụng thật, từ tạo câu hỏi, đối chiếu nguồn đến lên lịch ôn câu sai.</p>
+        </div>
+
+        <div class="journey">
+          <article class="journey-step journey-prepare reveal">
+            <div class="journey-copy">
+              <span class="stage">GIAI ĐOẠN 01 · TẠO QUIZ</span>
+              <h3>Bắt đầu từ<br>tài liệu của bạn.</h3>
+              <p>Tạo môn học, nạp một hoặc nhiều PDF và chọn phần muốn ôn. Chọn từ 1 đến 25 câu, độ khó và yêu cầu riêng để AI tạo bộ trắc nghiệm bám sát tài liệu.</p>
+              <span class="journey-tag">PDF → Quiz</span>
+            </div>
+            <figure class="prepare-visual">
+              <a class="journey-screen prepare-screen" href="pics/2aOboRKkIUOyDKhU1qwKHQeb8SENIQpx7rlVfwZM.jpg" target="_blank" rel="noopener noreferrer" aria-label="Mở ảnh đầy đủ: Màn hình môn Lịch sử với tài liệu 3 trang và bộ quiz 10 câu"><img src="pics/2aOboRKkIUOyDKhU1qwKHQeb8SENIQpx7rlVfwZM.jpg" alt="Màn hình môn Lịch sử với tài liệu 3 trang và bộ quiz 10 câu" width="1280" height="2772" loading="lazy" decoding="async"></a>
+              <figcaption class="prepare-caption">
+                <span class="stage">TẠI MÔN LỊCH SỬ</span>
+                <strong class="prepare-filename">đề-cương-thi-lịch-sử-11-mn.pdf</strong>
+                <div class="prepare-metrics">
+                  <div><strong>3</strong><span>trang PDF</span></div>
+                  <div><strong>10</strong><span>câu trong quiz</span></div>
+                </div>
+                <p>Mở ảnh để xem giao diện đầy đủ <span aria-hidden="true">↗</span></p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="journey-step journey-evidence reveal">
+            <div class="evidence-header">
+              <span class="stage">GIAI ĐOẠN 02 · KIỂM CHỨNG</span>
+              <h3>Không phải chỉ biết đáp án.<br><em>Còn biết tìm ở đâu.</em></h3>
+              <p>Sau khi trả lời, người học có thể xem lời giải, mở đúng trang PDF nguồn hoặc báo lỗi để AI kiểm tra lại.</p>
+            </div>
+            <div class="evidence-grid">
+              <figure class="evidence-figure">
+                <a class="journey-screen evidence-screen" href="pics/2aOboRKkIi5nEfEdU47AXS9pUN7MEK5FYFZN9eFs.jpg" target="_blank" rel="noopener noreferrer" aria-label="Mở ảnh đầy đủ: Màn hình kết quả quiz Lịch sử, câu 1 đúng, giải thích và nút Mở nguồn Trang 1"><img src="pics/2aOboRKkIi5nEfEdU47AXS9pUN7MEK5FYFZN9eFs.jpg" alt="Màn hình kết quả quiz Lịch sử, câu 1 đúng, giải thích và nút Mở nguồn Trang 1" width="1280" height="2772" loading="lazy" decoding="async"></a>
+                <figcaption>Ảnh kết quả thật: 6/10 câu đúng, 4 câu sai vào Leitner. <a href="pics/2aOboRKkIi5nEfEdU47AXS9pUN7MEK5FYFZN9eFs.jpg" target="_blank" rel="noopener noreferrer">Xem ảnh đầy đủ <span aria-hidden="true">↗</span></a></figcaption>
+              </figure>
+              <div class="evidence-detail">
+                <span class="example-kicker">CÂU 01 · QUIZ LỊCH SỬ</span>
+                <h4>Trong cuộc cải cách Duy tân Minh Trị (1868) tại Nhật Bản, thể chế chính trị nào đã được thiết lập sau khi Hiến pháp mới được ban hành vào năm 1889?</h4>
+                <div class="evidence-answer"><span aria-hidden="true">✓</span><div><small>ĐÁP ÁN ĐÚNG · A</small><strong>Chế độ quân chủ lập hiến</strong></div></div>
+                <div class="evidence-explanation">
+                  <strong>Giải thích trên ứng dụng</strong>
+                  <p>Theo tài liệu, Hiến pháp mới ban hành năm 1889 chính thức thiết lập chế độ quân chủ lập hiến tại Nhật Bản.</p>
+                </div>
+                <div class="evidence-source">
+                  <div class="evidence-source-heading"><strong>Tài liệu nguồn</strong><span>Trang 1</span></div>
+                  <span class="evidence-filename">đề-cương-thi-lịch-sử-11-mn.pdf</span>
+                  <p>Nút <b>Mở nguồn (Trang 1)</b> dẫn đến đúng trang. Khi xác định được vị trí đoạn liên quan, ứng dụng đóng khung và phóng to vùng đó để dễ đối chiếu.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="journey-step journey-review reveal">
+            <div class="review-intro">
+              <div class="journey-copy">
+                <span class="stage">GIAI ĐOẠN 03 · ÔN LẠI</span>
+                <h3>Học lại trước<br>khi quên.</h3>
+                <p>Câu sai tự động vào Hộp 1. Mỗi lần trả lời đúng, khoảng cách giữa các lần ôn tăng lên. Trả lời sai thì câu hỏi quay lại Hộp 1.</p>
+              </div>
+              <div class="leitner-detail">
+                <span class="stage">BỐN MỐC ÔN THEO LEITNER</span>
+                <ol class="leitner-track" aria-label="Lịch ôn giãn cách qua bốn hộp">
+                  <li><span>Hộp 1</span><strong>1</strong><small>ngày</small></li>
+                  <li><span>Hộp 2</span><strong>3</strong><small>ngày</small></li>
+                  <li><span>Hộp 3</span><strong>7</strong><small>ngày</small></li>
+                  <li><span>Hộp 4</span><strong>14</strong><small>ngày</small></li>
+                </ol>
+              </div>
+            </div>
+            <div class="review-gallery">
+              <figure class="review-screen review-screen-home">
+                <a class="journey-screen " href="pics/2aOboRKkIjJWAQWGwp1rjz4j5dtQX0YtPpeYHdlg.jpg" target="_blank" rel="noopener noreferrer" aria-label="Mở ảnh đầy đủ: Trang chủ hiển thị câu đến hạn và thống kê bốn hộp Leitner"><img src="pics/2aOboRKkIjJWAQWGwp1rjz4j5dtQX0YtPpeYHdlg.jpg" alt="Trang chủ hiển thị câu đến hạn và thống kê bốn hộp Leitner" width="1280" height="2772" loading="lazy" decoding="async"></a>
+                <figcaption><h4>Biết hôm nay cần ôn gì</h4><p>Xem số câu đến hạn và số câu đang ở từng hộp. Chạm Ôn tập ngay để bắt đầu.</p></figcaption>
+              </figure>
+              <figure class="review-screen review-screen-reminder">
+                <a class="journey-screen " href="pics/2aOboRKkIkVCbSqCEmUd2zIeUExBfTzReUHZkd5E.jpg" target="_blank" rel="noopener noreferrer" aria-label="Mở ảnh đầy đủ: Màn hình cài đặt tần suất và giờ nhắc ôn tập"><img src="pics/2aOboRKkIkVCbSqCEmUd2zIeUExBfTzReUHZkd5E.jpg" alt="Màn hình cài đặt tần suất và giờ nhắc ôn tập" width="1280" height="2772" loading="lazy" decoding="async"></a>
+                <figcaption><h4>Đặt giờ ôn phù hợp</h4><p>Chọn giờ nhận nhắc theo đồng hồ thiết bị, hoặc tắt nhắc ôn khi không cần.</p></figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+
+        <div class="design-decisions reveal">
+          <div class="decisions-heading"><span class="label">TỪ NGHIÊN CỨU ĐẾN THIẾT KẾ</span><h3>Vì sao DuoQuiz<br>được tổ chức như vậy?</h3></div>
+          <div class="decision-copy">
+            <h4>Chủ động kiểm tra</h4><p>8/10 người được phỏng vấn chỉ phát hiện phần chưa hiểu khi tự trả lời hoặc giải thích. Quiz giúp họ bắt đầu sớm hơn từ tài liệu đã có.</p>
+          </div>
+          <div class="decision-copy">
+            <h4>Nguồn theo yêu cầu</h4><p>Trang PDF chỉ mở khi người học chọn trong phần review. Đóng khung vùng liên quan giúp đọc slide chữ nhỏ trên điện thoại.</p>
+          </div>
+          <div class="decision-copy">
+            <h4>Nhắc học có kiểm soát</h4><p>15/24 người khảo sát từng tắt thông báo ứng dụng học tập. Vì vậy, DuoQuiz giới hạn một lời nhắc mỗi ngày và cho phép đổi giờ hoặc tắt.</p>
+          </div>
+        </div>
       </div>
-    </div></section>
-    <section id="project" class="section project"><div class="wrap project-grid"><div class="project-intro reveal"><span class="label">04 / KHÁM PHÁ DỰ ÁN</span><h2>Thiết kế có câu chuyện.<br><span>Câu chuyện có bằng chứng.</span></h2><p>Khám phá quá trình nghiên cứu, quyết định sản phẩm và bộ giao diện của DuoQuiz.</p></div><div class="project-links"><a class="project-card reveal" href="https://www.behance.net/gallery/259019509/DuoQuiz" target="_blank" rel="noopener noreferrer"><span class="project-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/behance.svg" width="27" height="27" alt=""></span><span class="project-card-text"><small>CASE STUDY</small><strong>Xem câu chuyện thiết kế</strong><span>Page Behance trong file Figma</span></span><span class="project-arrow" aria-hidden="true">↗</span></a><a class="project-card reveal" href="https://www.figma.com/design/Bj67vBURruXnukKjv3GQXK/DuoQuiz---Figma-UI?node-id=1-2" target="_blank" rel="noopener noreferrer"><span class="project-icon figma-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/figma.svg" width="27" height="27" alt=""></span><span class="project-card-text"><small>FIGMA PROJECT</small><strong>Khám phá bộ thiết kế</strong><span>Màn hình ứng dụng và Design System</span></span><span class="project-arrow" aria-hidden="true">↗</span></a></div></div></section>
+    </section>
+    <section id="download" class="section download-section">
+      <div class="wrap download-grid">
+        <div class="download-intro reveal">
+          <span class="label">04 / TẢI ỨNG DỤNG</span><h2>Bắt đầu ôn tập.<br><span>Cùng DuoQuiz.</span></h2>
+          <p>Tải ứng dụng Android và biến tài liệu môn học của bạn thành những phiên ôn ngắn mỗi ngày.</p>
+          <div class="hero-actions"><a class="button hero-cta-primary" href="https://github.com/PTUDTTBDD/duoQuiz-frontend/releases" target="_blank" rel="noopener noreferrer">Tải APK Android <span aria-hidden="true">↓</span></a></div>
+          <p class="download-note">Qua GitHub Releases · Chọn tệp APK trong bản phát hành mới nhất.</p>
+        </div>
+        <div class="install-card reveal">
+          <h3>Hướng dẫn cài đặt</h3>
+          <ol class="install-steps">
+            <li><div><strong>Tải tệp APK</strong><p>Mở link trên điện thoại Android, tìm mục Assets của bản phát hành mới nhất và chọn tệp .apk.</p></div></li>
+            <li><div><strong>Cài đặt trên điện thoại</strong><p>Mở tệp vừa tải. Nếu Android yêu cầu, cho phép cài từ nguồn đang mở tệp rồi chọn Cài đặt.</p></div></li>
+            <li><div><strong>Đăng nhập và ôn tập</strong><p>Đăng ký hoặc đăng nhập bằng email hay Google. Tạo môn, tải PDF và tạo quiz đầu tiên.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <!-- Thêm liên kết form đánh giá vào mục dưới và bỏ thuộc tính hidden khi có URL. -->
+    <section id="feedback" class="section feedback-section" hidden><div class="wrap value-strip"><div><span class="label">PHẢN HỒI</span><h3>Chia sẻ trải nghiệm của bạn với DuoQuiz.</h3></div></div></section>
+    <section id="project" class="section project"><div class="wrap project-grid"><div class="project-intro reveal"><span class="label">05 / KHÁM PHÁ DỰ ÁN</span><h2>Thiết kế có câu chuyện.<br><span>Câu chuyện có bằng chứng.</span></h2><p>Khám phá đồ án môn CO3043 – Phát triển ứng dụng trên thiết bị di động (HCMUT), từ nghiên cứu và quyết định thiết kế đến bản phát hành DuoQuiz.</p></div><div class="project-links"><a class="project-card reveal" href="DuoQuiz%20-%20Poster%20A0%20-%20v2.pdf" target="_blank" rel="noopener noreferrer"><span class="project-icon project-icon-pdf" aria-hidden="true">PDF</span><span class="project-card-text"><small>POSTER SẢN PHẨM</small><strong>Xem poster DuoQuiz</strong><span>Poster A0 · Bản PDF</span></span><span class="project-arrow" aria-hidden="true">↗</span></a><a class="project-card reveal" href="https://github.com/PTUDTTBDD/duoQuiz-frontend" target="_blank" rel="noopener noreferrer"><span class="project-icon figma-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/github.svg" width="27" height="27" alt=""></span><span class="project-card-text"><small>GITHUB PROJECT</small><strong>Mã nguồn ứng dụng</strong><span>DuoQuiz frontend</span></span><span class="project-arrow" aria-hidden="true">↗</span></a><a class="project-card reveal" href="https://www.behance.net/gallery/259019509/DuoQuiz" target="_blank" rel="noopener noreferrer"><span class="project-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/behance.svg" width="27" height="27" alt=""></span><span class="project-card-text"><small>BEHANCE CASE STUDY</small><strong>Xem câu chuyện thiết kế</strong><span>Case study chính thức trên Behance</span></span><span class="project-arrow" aria-hidden="true">↗</span></a><a class="project-card reveal" href="https://www.figma.com/design/Bj67vBURruXnukKjv3GQXK/DuoQuiz---Figma-UI?node-id=1-2" target="_blank" rel="noopener noreferrer"><span class="project-icon figma-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/figma.svg" width="27" height="27" alt=""></span><span class="project-card-text"><small>FIGMA PROJECT</small><strong>Khám phá bộ thiết kế</strong><span>Màn hình ứng dụng và Design System</span></span><span class="project-arrow" aria-hidden="true">↗</span></a></div></div></section>
   </main>
   <footer class="footer"><div class="wrap footer-inner"><a class="logo" href="#top" aria-label="DuoQuiz, về đầu trang"><span class="logo-mark" aria-hidden="true"><img src="logo-duoquiz.svg" alt="" width="95" height="70"></span><span>DuoQuiz</span></a><p>Biết mình hổng chỗ nào trước khi quá muộn.</p><span>HCMUT · 2026</span></div></footer>
 </body>

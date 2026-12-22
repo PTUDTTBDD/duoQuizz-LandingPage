@@ -10,6 +10,9 @@ if (reducedMotion || !('IntersectionObserver' in window)) {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.08, rootMargin: '0px 0px 60px 0px' });
-  items.forEach((item) => observer.observe(item));
+  }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
+  items.forEach((item) => {
+    item.classList.add('will-reveal');
+    observer.observe(item);
+  });
 }
